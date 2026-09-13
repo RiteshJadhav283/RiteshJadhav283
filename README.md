@@ -1,27 +1,46 @@
-<h1 align="center">Hi 👋, I'm Ritesh Jadhav</h1>
-<h3 align="center">“A Seconf-year engineering student from India, exploring and gaining experience in various fields of technology. Passionate about learning, building, and innovating.”</h3>
+# Ritesh Jadhav
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=riteshjadhav283&label=Profile%20views&color=0e75b6&style=flat" alt="riteshjadhav283" /> </p>
+Computer Science Engineering undergraduate at ITM Skills University (Class of 2028).  
+Focusing on backend systems, real-time architectures, and applied machine learning, with foundational exploration into systems programming.
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=riteshjadhav283" alt="riteshjadhav283" /></a> </p>
+[LinkedIn](https://linkedin.com/in/ritesh-jadhav-019007319) • [LeetCode](https://www.leetcode.com/riteshjadhav283) • [Email](mailto:ritesh6798@hotmail.com)
 
-- 🔭 I’m currently working on **Building an Open-Source Microcontroller Simulator — a web-based platform that allows users to simulate microcontrollers (like Arduino/AVR) directly in the browser.**
+---
 
-- 📫 How to reach me **ritesh6798@hotmail.com**
+## Experience & Open Source
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/ritesh-jadhav-019007319" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ritesh-jadhav-019007319" height="30" width="40" /></a>
-<a href="https://instagram.com/ritesh._.jadhavv" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="ritesh._.jadhavv" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/riteshjadhav283" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="riteshjadhav283" height="30" width="40" /></a>
-</p>
+### **Software Development Intern** — [FOSSEE, IIT Bombay](https://fossee.in/)
+*Contributed to [OpenHW Studio](https://github.com/OpenHW-Studio), an open-source, browser-based embedded systems simulation platform.*
+- **Simulation & Hardware Emulation**: Integrated simulation workflows for microcontrollers and sensors including ESP32, DHT22, MQ2, HC-SR04, and raindrop sensors.
+- **State Synchronization**: Built and maintained real-time hardware-state synchronization pipelines between browser runtime simulators and application state.
+- **Platform Development**: Developed features across frontend interfaces, backend services, automated code assessment, and gamified learning workflows.
+- **Maintenance & Stability**: Currently collaborating in a 4-intern core team on site optimization, bug resolution, reliability testing, and simulation stability.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://canvasjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/Hardik0307/Hardik0307/master/assets/canvasjs-charts.svg" alt="canvasjs" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://graphql.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg" alt="graphql" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> </p>
+---
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=riteshjadhav283&show_icons=true&locale=en&layout=compact" alt="riteshjadhav283" /></p>
+## Featured Engineering Projects
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=riteshjadhav283&show_icons=true&locale=en" alt="riteshjadhav283" /></p>
+| Project | Core Stack | Key Technical Architecture |
+| :--- | :--- | :--- |
+| **[TransactCore](https://github.com/RiteshJadhav283/Distributed_Transaction_System_System_Design)** | FastAPI, PostgreSQL, Redis, SQLAlchemy | Distributed financial transaction coordinator demonstrating Two-Phase Commit (2PC), Redis distributed locking, idempotency keys, fraud scoring heuristic, and compensation/rollback logic. |
+| **[PriceWatch](https://github.com/RiteshJadhav283/PriceWatch)** | Node.js, Express, MongoDB, Socket.io, React | Real-time product price tracking system with scheduled cron jobs (`node-cron`), automated external price scraping (`SearchAPI`), and live WebSocket alerts for wishlist price drops. |
+| **[Samavesh](https://github.com/RiteshJadhav283/Samavesh-Frontend)** | Next.js 16, TypeScript, Leaflet, Express, MongoDB | Urban transit analytics dashboard and bus bunching simulation interface for Mumbai public transportation, featuring GIS route mapping and vehicle telemetry tracking. |
+| **[Web-Based Arduino Simulator](https://github.com/RiteshJadhav283/Web-Based-Arduino-Simulator)** | React, Konva Canvas, AVR8js, Vite | Interactive browser-based circuit designer and simulator featuring drag-and-drop wiring, pin conflict resolution, real-time code generation, and AVR execution. |
+| **[AQI Prediction Pipeline](https://github.com/RiteshJadhav283/AQI-prediction-Model)** | Python, Scikit-Learn, Pandas, Streamlit | Regression pipeline trained on Central Pollution Control Board (CPCB) data (2015–2020) to predict city-level Air Quality Index values from multi-pollutant concentrations. |
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=riteshjadhav283&" alt="riteshjadhav283" /></p>
+---
 
+## Current Technical Exploration & Learning Goals
+
+* **Applied AI / Machine Learning**: Studying statistical learning theory, regression/classification pipelines, and reinforcement learning for transportation network optimization. (Currently architecting a football match outcome prediction model).
+* **Systems Programming & OS Concepts**: Actively learning C/C++, POSIX socket programming, concurrency primitives, and OS memory layout as foundational preparation for future low-level systems projects. *(Learning goal, not claiming production expertise)*.
+
+---
+
+## Technical Stack
+
+* **Languages**: C, C++, Python, JavaScript (ES6+), TypeScript, SQL
+* **Backend & APIs**: Node.js, Express, FastAPI, RESTful APIs, WebSockets (Socket.io)
+* **Frontend**: React, Next.js, HTML5, CSS3, Tailwind CSS, Leaflet
+* **Databases & Caching**: PostgreSQL, MongoDB, Redis
+* **Tools & Systems**: Git, Docker, Linux/POSIX Shell, Postman
