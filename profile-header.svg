@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 280" width="1100" height="280">
+<defs>
+<linearGradient id="bg"><stop stop-color="#091320"/><stop offset="1" stop-color="#113648"/></linearGradient>
+<linearGradient id="edge"><stop stop-color="#168b94"/><stop offset=".5" stop-color="#76ffdb"/><stop offset="1" stop-color="#349bcc"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#83edd9" opacity=".18"/></pattern>
+<path id="die" d="M0 -70 135 0 0 70 -135 0Z"/>
+</defs>
+<rect width="1100" height="280" rx="18" fill="url(#bg)"/><rect x="550" width="550" height="280" fill="url(#dots)"/>
+<g transform="translate(866 145)" stroke-linejoin="round">
+<g transform="scale(-1 -1)" stroke="#49dfcc" stroke-width="1.5" fill="none"><path opacity=".5" d="M70 44 l65 34 h36 l42 22"/><circle cx="213" cy="100" r="3" fill="#9afee4"/><path opacity=".5" d="M85 36 l65 34 h30 l42 22"/><circle cx="222" cy="92" r="3" fill="#9afee4"/><path opacity=".5" d="M100 28 l65 34 h24 l42 22"/><circle cx="231" cy="84" r="3" fill="#9afee4"/><path opacity=".5" d="M115 20 l65 34 h18 l42 22"/><circle cx="240" cy="76" r="3" fill="#9afee4"/></g>
+<g transform="scale(-1 1)" stroke="#49dfcc" stroke-width="1.5" fill="none"><path opacity=".5" d="M70 44 l65 34 h36 l42 22"/><circle cx="213" cy="100" r="3" fill="#9afee4"/><path opacity=".5" d="M85 36 l65 34 h30 l42 22"/><circle cx="222" cy="92" r="3" fill="#9afee4"/><path opacity=".5" d="M100 28 l65 34 h24 l42 22"/><circle cx="231" cy="84" r="3" fill="#9afee4"/><path opacity=".5" d="M115 20 l65 34 h18 l42 22"/><circle cx="240" cy="76" r="3" fill="#9afee4"/></g>
+<g transform="scale(1 -1)" stroke="#49dfcc" stroke-width="1.5" fill="none"><path opacity=".5" d="M70 44 l65 34 h36 l42 22"/><circle cx="213" cy="100" r="3" fill="#9afee4"/><path opacity=".5" d="M85 36 l65 34 h30 l42 22"/><circle cx="222" cy="92" r="3" fill="#9afee4"/><path opacity=".5" d="M100 28 l65 34 h24 l42 22"/><circle cx="231" cy="84" r="3" fill="#9afee4"/><path opacity=".5" d="M115 20 l65 34 h18 l42 22"/><circle cx="240" cy="76" r="3" fill="#9afee4"/></g>
+<g transform="scale(1 1)" stroke="#49dfcc" stroke-width="1.5" fill="none"><path opacity=".5" d="M70 44 l65 34 h36 l42 22"/><circle cx="213" cy="100" r="3" fill="#9afee4"/><path opacity=".5" d="M85 36 l65 34 h30 l42 22"/><circle cx="222" cy="92" r="3" fill="#9afee4"/><path opacity=".5" d="M100 28 l65 34 h24 l42 22"/><circle cx="231" cy="84" r="3" fill="#9afee4"/><path opacity=".5" d="M115 20 l65 34 h18 l42 22"/><circle cx="240" cy="76" r="3" fill="#9afee4"/></g>
+<g transform="translate(0 39)"><path d="M-135 0v11L0 81l135 -70V0" fill="#106078"/><use href="#die" fill="#092234" stroke="url(#edge)" stroke-width="2"/></g>
+<g transform="translate(0 15)"><path d="M-135 0v11L0 81l135 -70V0" fill="#106078"/><use href="#die" fill="#092234" stroke="url(#edge)" stroke-width="2"/></g>
+<g transform="translate(0 -9)"><path d="M-135 0v11L0 81l135 -70V0" fill="url(#edge)"/><use href="#die" fill="#092234" stroke="url(#edge)" stroke-width="2"/></g>
+<g transform="translate(0 -33)"><path d="M-135 0v11L0 81l135 -70V0" fill="#106078"/><use href="#die" fill="#103344" stroke="url(#edge)" stroke-width="2"/></g>
+<use href="#die" transform="translate(0 -33) scale(.84)" fill="none" stroke="#388da1"/>
+<text y="-15" fill="#99ffe3" text-anchor="middle" font-family="monospace" font-size="54" font-weight="bold">RJ</text></g>
+<g font-family="Arial, sans-serif"><path d="M53 55l10 8-10 8m16 0h13" stroke="#67f5cf" stroke-width="4" fill="none"/><text x="99" y="70" fill="#76f9d5" font-family="monospace" letter-spacing="3" font-size="18">FULL-STACK DEVELOPER</text>
+<text x="48" y="157" fill="#f6faff" font-size="78" font-weight="700" letter-spacing="-3">Ritesh Jadhav<tspan fill="#67f5cf">.</tspan></text>
+<text x="53" y="218" fill="#bfd6e6" font-size="25">Backend systems  ·  Web applications  ·  Applied AI</text></g></svg>
